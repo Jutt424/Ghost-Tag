@@ -8,11 +8,11 @@ QualitySettings:
   m_QualitySettings:
   - serializedVersion: 4
     name: Mobile
-    pixelLightCount: 2
+    pixelLightCount: 1
     shadows: 0
     shadowResolution: 1
     shadowProjection: 1
-    shadowCascades: 2
+    shadowCascades: 1
     shadowDistance: 0
     shadowNearPlaneOffset: 3
     shadowCascade2Split: 0.33333334
@@ -24,16 +24,16 @@ QualitySettings:
     anisotropicTextures: 1
     antiAliasing: 0
     softParticles: 0
-    softVegetation: 1
+    softVegetation: 0
     realtimeReflectionProbes: 0
     billboardsFaceCameraPosition: 1
     useLegacyDetailDistribution: 1
     adaptiveVsync: 0
-    vSyncCount: 0
-    realtimeGICPUUsage: 100
+    vSyncCount: 1
+    realtimeGICPUUsage: 25
     adaptiveVsyncExtraA: 0
     adaptiveVsyncExtraB: 0
-    lodBias: 1
+    lodBias: 1.5
     maximumLODLevel: 0
     enableLODCrossFade: 1
     streamingMipmapsActive: 0
